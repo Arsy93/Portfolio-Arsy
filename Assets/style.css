@@ -1,0 +1,78 @@
+:root {
+  /*Primary Colors */
+  --color-p: #8e94f2;
+  --color-pd: #8187dc;
+
+   /* Secondary & Tertiary Colors */
+  --color-s: #bbadff;
+  --color-t: #9fa0ff;
+
+  /* Text Colors*/
+  --color-txt: #757bc8;
+  --color-txtl: #ada7ff;
+
+   /* Surface Colors */
+  --color-bg: #e0c3fc;
+  --color-bd: #9fa0ff;
+  --color-bds: #rgba(155,165,255, 0.25);
+
+   /* Accent Colors*/
+  --color-a1: #cbb2fe;
+  --color-a2: #dab6fc;
+
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-size: 13;
+}
+.header {
+  background-color: var(--color-bg);
+  text-decoration: none;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  font: size 30px;
+  display: flex;
+  font-display: row;
+  justify-content: center;
+  position:sticky
+}
+.nav-links{
+  display:flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: center;
+
+}
+.nav-links a {
+  text-decoration: none;
+  color: var(--color-pd);
+}
+.nav-links a:hover {
+  text-decoration: underline;
+  font-size: 1.2rem;
+  padding: 40px;
+  text-shadow: #e0c3fc;
+}
+
+.hero {
+  background-color: var(--color-bd);
+  color: var(--color-a1);
+  display: flex;
+  
+}
+.hwrap {
+  justify-content: right;
+  align-items: end;
+}
+.cta {
+  align-items: end;
+  justify-content: right;
+}
